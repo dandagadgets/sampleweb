@@ -324,6 +324,42 @@ section h2 { font-size: clamp(1.6rem, 3.2vw, 2.35rem); font-weight: 600; margin-
 .hero__wave rect:nth-child(5n) { animation-delay: -0.3s; }
 @keyframes waveBreathe { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
 
+/* ADMISSIONS */
+.admissions {
+  background: linear-gradient(135deg, var(--terracotta), var(--terracotta-deep));
+  border-radius: 28px;
+  max-width: calc(var(--maxw) - 48px);
+  text-align: center;
+}
+.admissions__inner { display: flex; flex-direction: column; align-items: center; }
+.admissions__icon {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.18);
+  color: var(--on-terracotta);
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+}
+.admissions__icon svg { width: 30px; height: 30px; }
+.admissions__eyebrow { color: var(--on-terracotta); }
+.admissions__eyebrow::before { background: var(--on-terracotta); }
+.admissions__headline {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  color: var(--on-terracotta);
+  margin: 4px 0 16px;
+}
+.admissions__sub { color: var(--on-terracotta); font-size: 1.05rem; margin-bottom: 8px; }
+.admissions__sub strong { font-weight: 700; }
+.admissions__tagline { font-family: 'Fraunces', serif; font-style: italic; color: rgba(255,255,255,0.8); margin-bottom: 30px; }
+.admissions__actions { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.admissions .btn--primary { background: var(--rose); box-shadow: 0 10px 22px rgba(232, 131, 90, 0.4); }
+.admissions .btn--primary:hover { background: var(--rose); filter: brightness(1.08); box-shadow: 0 16px 30px rgba(232, 131, 90, 0.5); }
+.admissions .btn--ghost { color: var(--on-terracotta); border-color: rgba(255,255,255,0.4); }
+.admissions .btn--ghost:hover { border-color: var(--on-terracotta); }
+
 /* ABOUT */
 .about {
   position: relative;
