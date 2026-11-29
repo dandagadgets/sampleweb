@@ -437,10 +437,15 @@ section h2 { font-size: clamp(1.6rem, 3.2vw, 2.35rem); font-weight: 600; margin-
 }
 
 /* CLINIC */
-.clinic__grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; margin-top: 30px; }
+.locations { display: flex; flex-direction: column; gap: 40px; margin-top: 30px; }
+.clinic__grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; }
 .clinic-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); }
 .clinic-card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+.clinic-card__logo { width: 42px; height: 42px; border-radius: 50%; background: var(--panel); color: var(--terracotta); display: grid; place-items: center; margin-bottom: 14px; }
+.clinic-card__logo svg { width: 23px; height: 23px; }
+.clinic-card__tagline { font-family: 'Fraunces', serif; font-style: italic; font-size: 0.85rem; font-weight: 600; color: var(--rose); margin-bottom: 10px; }
 .clinic-card__area { margin-bottom: 18px; font-size: 0.92rem; }
+.clinic-card__desc { font-size: 0.88rem; margin: 10px 0 18px; }
 .clinic-card__fee { font-family: 'Fraunces', serif; font-weight: 600; color: var(--terracotta); font-size: 1.3rem; margin-bottom: 16px; }
 .clinic-card__fee span { display: block; font-family: 'Figtree', sans-serif; font-weight: 500; color: var(--ink-soft); font-size: 0.82rem; margin-top: 2px; }
 .clinic-card__timing-note { background: var(--panel); border: 1px dashed var(--border); border-radius: 12px; padding: 14px 16px; font-size: 0.85rem; color: var(--ink-soft); margin-bottom: 22px; }
